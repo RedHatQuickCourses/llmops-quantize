@@ -142,7 +142,7 @@ Red Hat Consulting and customers **should not perform custom quantization runs w
 | Recommended for compute capability >=9.0 (Hopper and Blackwell).
 |===
 
-For a full list of supported hardware vs quantization scheme mapping, refer to the link:https://docs.vllm.ai/en/latest/features/quantization/supported_hardware.html#supported-hardware[vLLM documentation].
+For a full list of supported hardware vs quantization scheme mapping, refer to the link:https://docs.vllm.ai/en/latest/features/quantization/index.html#supported-hardware[vLLM documentation].
 
 === Supported quantization methods/recipies and when to use what?
 
